@@ -1,0 +1,27 @@
+# Overview
+
+This page describes how to get, build, and run a OSPRay-enabled version of Paraview.
+
+Though OSPRay comes with a set of model viewers for testing, the ultimate goal for OSPRay is to provide a library that is accessible through existing standard vis tools such as Kitware's ParaView that is widely used all through the scientific visualization community. While a full integration of OSPRay into ParaView would require some additional effort, TACC's visualization group (in particular, Carson Brownlee) have created a paraview plugin that allows for accessing at least many of OSPRay's features within an off-the-shelf paraview build.
+
+# Prerequisites
+
+To build and run this ospray-enabled paraview, you need essentially three ingredients: The "pvOSPRay" plugin itself (i.e., the plugin into paraview that uses ospray); a version of ospray that supports that plugin's functionality, and the proper version of paraview for which this plugin was written.
+
+## Getting and building OSPRay
+
+pvOSPRay should be supported by the latest release branch. To get an build:
+
+- Get the latest release (or, if desired, devel branch) off ospray.github.io, and put it into, e.g., ~/Projects/ospray
+- Build this version:
+          cd ~/Projects/ospray
+          mkdir bin
+          cd bin
+          ccmake ..  # then 'c'onfigure and 'g'enerate
+
+You should now have ~/Projects/ospray/bin/libospray.so as well as a few additional libaries.
+          
+## Getting and building pvOSPRay
+
+Instructions for getting and building pvOSPray can be found at
+https://github.com/TACC/pvOSPRay
