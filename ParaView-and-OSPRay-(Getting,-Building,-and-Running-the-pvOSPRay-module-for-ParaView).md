@@ -18,6 +18,7 @@ pvOSPRay should be supported by the latest release branch. To get an build:
           mkdir bin
           cd bin
           ccmake ..  # then 'c'onfigure and 'g'enerate
+          make -j 16
 
 You should now have ~/Projects/ospray/bin/libospray.so as well as a few additional libaries.
           
