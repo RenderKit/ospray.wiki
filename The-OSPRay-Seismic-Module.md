@@ -12,7 +12,7 @@ The seismic module can now be enabled in the OSPRay build. Set the _DDSROOT_ env
 
 Then, run CMake to configure your OSPRay build. Make sure the volume viewer, loaders module and seismic module are enabled through the _OSPRAY_APPS_VOLUMEVIEWER_, _OSPRAY_MODULE_LOADERS_ and _OSPRAY_MODULE_SEISMIC_ flags, respectively. The location of the required DDS components should be detected automatically. Complete the build to generate the new modules.
 
-The volume viewer can then be launched with the additional “-module seismic” flag to enable loading of seismic data files. The seismic data files should be referenced within a “.osp” files as usual, for example:
+The volume viewer can then be launched with the additional “-module seismic” flag to enable loading of seismic data files. The seismic data files should be referenced within a “.osp” file as usual, for example:
 
 _data.osp_:
 
