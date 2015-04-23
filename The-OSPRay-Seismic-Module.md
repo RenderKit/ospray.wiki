@@ -1,6 +1,6 @@
 # Overview
 
-The OSPRay seismic module enables several seismic data formats (SEG-Y, Stanford SEP, DDS, etc.) to be loaded through the loaders module and the example volume viewer application (ospVolumeViewer). The module makes use of the FreeDDS library, which is available at [ http://www.freeusp.org/DDS/download.php]( http://www.freeusp.org/DDS/download.php). To build the seismic module, first download the _DDS_src.2011-07-15.tgz_ file and extract the source. FreeDDS needs to be built with the “-fPIC” flag to be linked with OSPRay, which is not enabled by default. Edit the _DDS.2011-07-15/src/lib/host/MakeArchMacro_ file to add the “-fPIC” flag using the command:
+The OSPRay seismic module enables several seismic data formats (SEG-Y, Stanford SEP, DDS, etc.) to be loaded through the loaders module and the example volume viewer application, ospVolumeViewer. The module makes use of the FreeDDS library, which is available at [ http://www.freeusp.org/DDS/download.php]( http://www.freeusp.org/DDS/download.php). To build the seismic module, first download the _DDS_src.2011-07-15.tgz_ file and extract the source. FreeDDS needs to be built with the “-fPIC” flag to be linked with OSPRay, which is not enabled by default. Edit the _DDS.2011-07-15/src/lib/host/MakeArchMacro_ file to add the “-fPIC” flag using the command:
 
     sed -i "s/CFLAGS=/CFLAGS= -fPIC /g" DDS.2011-07-15/src/lib/host/MakeArchMacro
 
