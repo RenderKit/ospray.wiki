@@ -8,7 +8,7 @@ Afterward, build and install FreeDDS according to its included README.
 
 The seismic module can now be enabled in the OSPRay build. Set the DDSROOT environment variable to the location of your FreeDDS installation:
 
-export DDSROOT=~/local/DDS.2011-07-15
+    export DDSROOT=~/local/DDS.2011-07-15
 
 Then, run CMake to configure your OSPRay build. Make sure the volume viewer, loaders module and seismic module are enabled through the OSPRAY_APPS_VOLUMEVIEWER, OSPRAY_MODULE_LOADERS and OSPRAY_MODULE_SEISMIC flags, respectively. The location of the required DDS components should be detected automatically. Complete the build to generate the new modules.
 
