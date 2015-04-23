@@ -6,7 +6,13 @@ Though OSPRay comes with a set of model viewers for testing, the ultimate goal f
 
 # Prerequisites
 
-To build and run this ospray-enabled paraview, you need essentially three ingredients: The "pvOSPRay" plugin itself (i.e., the plugin into paraview that uses ospray); a version of ospray that supports that plugin's functionality, and the proper version of paraview for which this plugin was written.
+To build and run this OSPRay-enabled ParaView, you need essentially three ingredients:
+- The "pvOSPRay" plugin itself (i.e., the plugin into ParaView that uses OSPRay),
+- a version of OSPRay that supports that plugin's functionality,
+- and the proper version of ParaView for which this plugin was written.
+
+Furthermore, you need
+- qt >= 4.7.0
 
 ## Getting and building OSPRay
 
