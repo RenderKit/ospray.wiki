@@ -14,7 +14,7 @@ Then, run CMake to configure your OSPRay build. Make sure the volume viewer, loa
 
 The volume viewer can then be launched with the additional “-module seismic” flag to enable loading of seismic data files. The seismic data files should be referenced within a “.osp” files as usual, for example:
 
-    data.osp:
+_data.osp_:
 
     <volume>
       <filename> data.sgy </filename>
