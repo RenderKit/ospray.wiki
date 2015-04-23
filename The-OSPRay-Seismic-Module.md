@@ -6,7 +6,7 @@ The OSPRay seismic module enables several seismic data formats (SEG-Y, Stanford 
 
 Afterward, build and install FreeDDS according to its included README.
 
-The seismic module can now be enabled in the OSPRay build. Set the _DDSROOT_ environment variable to the location of your FreeDDS installation:
+The seismic module can now be enabled in the OSPRay build. Set the _DDSROOT_ environment variable to the location of your FreeDDS installation, for example:
 
     export DDSROOT=~/local/DDS.2011-07-15
 
