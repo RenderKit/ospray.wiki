@@ -1,5 +1,3 @@
-This github wiki is primarily intended to serve as a "live" documentation of the OSPRay Project.
-
 # What is OSPRay
 
 OSPRay is a free, open-source rendering library for software-defined, high-fidelity visualization.
