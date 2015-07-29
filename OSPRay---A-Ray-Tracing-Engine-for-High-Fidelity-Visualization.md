@@ -8,7 +8,9 @@ OSPRay is a free, open-source rendering library for software-defined, high-fidel
 
 Note that OSPRay is not a vis *tool*, but rather a rendering *library* to be integrated into existing vis tools. It is also not a general "realtime ray-tracing" library intended for real-time ray traced games, nor necessarily for photo-realisitic movie- or production rendering. While possibly applicable to either of those at some point in time, the primary focus of OSPRay is, most specifically, high-fidelity visualization.
 
-# The OSPRay ParaView Plugin (pvOSPRay)
+# The "pvOSPRay" ParaView Plugin
+
+The pvOSPRay ParaView plugin is currently being developed by the Texas Advanced Computing Center (TACC), and is hosted by them as a separate github project under https://tacc.github.io/pvOSPRay .
 
 # Documentation for the sample viewers that come with OSPRay
 
