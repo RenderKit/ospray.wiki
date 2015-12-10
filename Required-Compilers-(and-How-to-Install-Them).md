@@ -1,5 +1,3 @@
-# Supported Compilers (and How to Install Them)
-
 Though we do everything possible to support as wide a range of different compilers, operating systems, and build environments as possible there nevertheless are some requirements that the compilers etc have to meet to properly compile OSPRay.
 
 ## Required: ISPC 1.8.2
@@ -19,6 +17,10 @@ When planning on using the Intel C Compiler we suggest version 15.0 or newer, an
 ### Linux, pre-CentOS 7 (e.g., CentOS 6.5)
 
 CentOS 6.5 by default comes with versions of GCC and stdlibcpp that do not support C++-11. Even when you're planning on using a C++11-enabled version of Intel compiler (e.g., version 15 or newer) you _still_ need to have a C++-11 enabled version of stdlibcpp installed on your system. To do so, have a look at the "Installing C++-11 devtools on a CentOS 6 machine" section below.
+
+### Mac OSX
+
+We suggest using the most recent version of clang through homebrew.
 
 
 
