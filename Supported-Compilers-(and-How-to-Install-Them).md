@@ -18,7 +18,17 @@ When planning on using the Intel C Compiler we suggest version 15.0 or newer, an
 
 ### Linux, pre-CentOS 7 (e.g., CentOS 6.5)
 
-CentOS 6.5 by default comes with versions of GCC and stdlibcpp that do not support C++-11. Even when you're planning on using a C++11-enabled version of Intel compiler (e.g., version 15 or newer) you _still_ need to have a C++-11 enabled version of stdlibcpp installed on your system. To do so, have a look at Installing C++-11 devtools on a CentOS 6 machine.
+CentOS 6.5 by default comes with versions of GCC and stdlibcpp that do not support C++-11. Even when you're planning on using a C++11-enabled version of Intel compiler (e.g., version 15 or newer) you _still_ need to have a C++-11 enabled version of stdlibcpp installed on your system. To do so, have a look at the "Installing C++-11 devtools on a CentOS 6 machine" section below.
 
 
+
+# Installing C++-11 devtools on a CentOS 6 Machine
+
+A good description of installing the newest version of GCC on a CentOS box is given at http://superuser.com/questions/834862/how-to-install-g-4-9-2-in-cent-os-6-5
+
+To summarize (you can just copy-n-paste this into a bash shell):
+    cd /etc/yum.repos.d
+    wget http://linuxsoft.cern.ch/cern/scl/slc6-scl.repo
+    yum -y --nogpgcheck install devtoolset-3-gcc devtoolset-3-gcc-c++
+    scl enable devtoolset-3 bash
 
