@@ -37,7 +37,7 @@ OSPRay is initialized with the ospInit() function call which takes command line 
 
 The second option is to explicitly launch the app on rank 0 and worker ranks on the other nodes. This is done by running 'ospray_mpi_worker' on worker nodes and the application on the display node. Here's the same example above using this syntax:
 
-`$ mpirun -perhost 1 -hosts localhost,localhost ./ospVolumeViewer ~/data/magnetic-512-volume/magnetic-512-volume.osp --osp:mpi -showframerate : -hosts c1,c2,c3,c4 --osp:mpi`
+`$ mpirun -perhost 1 -hosts localhost,localhost ./ospVolumeViewer ~/data/magnetic-512-volume/magnetic-512-volume.osp --osp:mpi -showframerate : -hosts c1,c2,c3,c4 ./ospray_mpi_worker --osp:mpi`
 
 # Running in data-distributed mode
 
