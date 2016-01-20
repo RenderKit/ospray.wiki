@@ -9,7 +9,7 @@ In addition to the standard build requirements of OSPRay, you must have the foll
 * An MPI enabled environment, such as a cluster
 * An MPI implementation you can build against which allows multi-threading (i.e. Intel MPI, MVAPICH2, etc...)
 
-# CMake build options
+# Building MPI enabled OSPRay
 
 The following options must be enabled when building CMake. Options can be enabled on the command line (with -D...) or through a gui (ccmake, cmake-gui)
 
