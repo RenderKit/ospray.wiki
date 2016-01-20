@@ -6,7 +6,7 @@ To install ISPC, follow the instructions on http://ispc.github.io
 
 ## Required: C++11 supported compiler and C++11 enabled std library
 
-In particular, OSPRay internally builds on top of Embree, which in its newest version uses C++-11. Hence, your compiler has to support C++-11. In addition, even if your _compiler_ supports C++11 (say, when using the Intel Compiler Version 15+) your _system_ still has to have a C++-11 ready version of the standard library.
+In particular, OSPRay internally builds on top of Embree, which in its newest version uses C++11. Hence, your compiler has to support C++11. In addition, even if your _compiler_ supports C++11 (say, when using the Intel Compiler Version 15+) your _system_ still has to have a C++11 ready version of the standard library.
 
 ### Linux, CentOS 7 and similar
 
