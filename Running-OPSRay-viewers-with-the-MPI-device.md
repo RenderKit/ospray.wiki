@@ -41,4 +41,4 @@ The second option is to explicitly launch the app on rank 0 and worker ranks on 
 
 # Running in data-distributed mode
 
-OSPRay has an experimental implementation of data-distributed volume rendering. If the code was built with this feature enabled (see above), OSPRay will track an environment variable which will determine the dimensions used for each block of data in the volume. OSPRay then takes these blocks and round-robin assigns them to worker nodes until the entire volume is covered by worker nodes.
+OSPRay has an experimental implementation of data-distributed volume rendering. If the code was built with this feature enabled (see above), OSPRay will track an environment variable (OSPRAY_DATA_PARALLEL) which will determine the dimensions used for each block of data in the volume. OSPRay then takes these blocks and round-robin assigns them to worker nodes until the entire volume is covered by worker nodes. The expected syntax is XxYxZ for dimensions. Thus to have a 2x3x4 block size, set OSPRAY_DATA_PARALLEL=2x3x4.
