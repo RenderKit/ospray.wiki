@@ -2,6 +2,8 @@
 
 OSPRay has multiple backends to use different types of hardware when rendering. Currently there are 3 backends: local, COI, and MPI. By default, OSPRay uses the local CPUs which the application calling OSPRay is running on. Here we show how to use the MPI backend with our sample viewers, specifically how to use multiple nodes in a cluster as the device which OSPRay dispatches all API calls to.
 
+It is recommended to use the latest release branch (currently 'release-0.9').
+
 # Prerequisites
 
 In addition to the standard build requirements of OSPRay, you must have the following items available in your environment in order to build/run OSPRay in MPI mode:
