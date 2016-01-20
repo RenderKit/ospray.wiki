@@ -31,13 +31,13 @@ The viewers are setup to be launched in two different setups. In either setup, t
 
 OSPRay is initialized with the ospInit() function call which takes command line arguments in and configures OSPRay based on what it finds. In this setup, the app is launched across all ranks, but workers will never return from ospInit(), essentially turning the application into a worker process for OSPRay. Here's an example of running the ospVolumeViewer data-replicated, using 'c1-c4' as compute nodes and localhost the process running the viewer itself:
 
-`mpirun -perhost 1 -hosts localhost,c1,c2,c3,c4 ./ospVolumeViewer ~/data/magnetic-512-volume/magnetic-512-volume.osp --osp:mpi -showframerate`
+`$ mpirun -perhost 1 -hosts localhost,c1,c2,c3,c4 ./ospVolumeViewer ~/data/magnetic-512-volume/magnetic-512-volume.osp --osp:mpi -showframerate`
 
 ## Option 2: separate app/worker launches
 
 The second option is to explicitly launch the app on rank 0 and worker ranks on the other nodes. This is done by running 'ospray_mpi_worker' on worker nodes and the application on the display node. Here's the same example above using this syntax:
 
-`mpirun -perhost 1 -hosts localhost,localhost ./ospVolumeViewer ~/data/magnetic-512-volume/magnetic-512-volume.osp --osp:mpi -showframerate : -hosts c1,c2,c3,c4 --osp:mpi`
+`$ mpirun -perhost 1 -hosts localhost,localhost ./ospVolumeViewer ~/data/magnetic-512-volume/magnetic-512-volume.osp --osp:mpi -showframerate : -hosts c1,c2,c3,c4 --osp:mpi`
 
 # Running in data-distributed mode
 
