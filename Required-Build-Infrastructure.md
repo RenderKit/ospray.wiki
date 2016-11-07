@@ -1,6 +1,6 @@
 Though we do everything possible to support as wide a range of different compilers, operating systems, and build environments as possible there nevertheless are some requirements that the compilers etc have to meet to properly compile OSPRay.
 
-## Required: ISPC 1.8.2
+## Required: ISPC 1.9.0
 
 To install ISPC, follow the instructions on http://ispc.github.io
 
