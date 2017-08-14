@@ -26,7 +26,7 @@ We are currently finished an initial "alpha" release of OSPRay, and will push th
 
 ### Which hardware platforms and instruction sets does OSPRay support?
     
-OSPRay can emit code for Intel(c) SSE, AVX, AVX2, and for Intel(c) Xeon Phi(tm). It should thus run on any Intel CPU that came out since approximately 2010.
+OSPRay can emit code for Intel(c) SSE, AVX, AVX2, and AVX512. It should thus run on any Intel CPU that came out since approximately 2010.
 
 ### Which Operating Systems does OSPRay run on
  
